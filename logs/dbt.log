@@ -1,0 +1,59 @@
+==================== 2026-06-14T11:13:26.640774Z | 019ec5d6-266e-7df2-9d7a-7079ec968c01 ====================
+11:13:26.640956 [info ]: Installing dbt project and profile setup
+11:13:26.661054 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+11:13:26.661943 [info ]: Success Project created successfully!
+11:13:26.662106 [info ]: Info Project name: jaffle_shop
+11:13:26.662219 [info ]: Info Project directory: jaffle_shop
+11:13:26.662328 [info ]: Info Setting up your profile...
+11:13:26.663806 [info ]: Info Creating new profile...
+11:14:29.758510 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+==================== 2026-06-14T11:22:49.211911Z | 019ec5de-bbfa-7980-ab03-0afdd9568d05 ====================
+11:22:49.212029 [info ]: Installing dbt project and profile setup
+11:22:49.213838 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+11:22:49.231925 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+11:22:49.232180 [info ]: Success Project created successfully!
+11:22:49.232350 [info ]: Info Project name: jaffle_shop_1
+11:22:49.232520 [info ]: Info Project directory: jaffle_shop_1
+11:22:49.232666 [info ]: Info Setting up your profile...
+11:22:49.232983 [info ]: Info Creating new profile...
+11:22:51.933782 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+11:25:24.360164 [info ]: Success Profile written to C:\Users\Jasper\.dbt\profiles.yml
+11:25:24.360517 [info ]: Validating profile inputs, adapters, and connection
+
+11:25:24.360759 [info ]: dbt-fusion 2.0.0-preview.190
+11:25:24.361206 [info ]: Started loading project
+11:25:24.363136 [info ]: Loading ~/.dbt/profiles.yml
+11:25:24.371194 [info ]: Finished loading project [  0.01s]
+11:25:24.371502 [error]: [InvalidConfig (dbt1005)]: The 'postgres' adapter is not yet supported by dbt Fusion. Supported adapters: snowflake, bigquery, databricks, redshift
+11:25:24.467629 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [2m 35s]
+[0m13:29:18.438320 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D45F3CA270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D45B9BB4D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D46138BB10>]}
+
+
+============================== 13:29:18.456905 | 4917645e-27a2-45a6-8186-fa44ee17dbbd ==============================
+[0m13:29:18.456905 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:29:18.457473 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Jasper\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:29:50.633093 [debug] [MainThread]: Starter project path: C:\Users\Jasper\Desktop\dbt\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m13:29:50.658574 [info ] [MainThread]: 
+Your new dbt project "dbt_test" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:29:50.658940 [info ] [MainThread]: Setting up your profile.
+[0m13:30:21.320339 [info ] [MainThread]: Profile dbt_test written to C:\Users\Jasper\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:30:21.321499 [debug] [MainThread]: Command `dbt init` succeeded at 13:30:21.321362 after 62.96 seconds
+[0m13:30:21.321825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D461501480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D4614269F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D4613D5BF0>]}
+[0m13:30:21.322161 [debug] [MainThread]: Flushing usage events
+[0m13:30:21.999318 [debug] [MainThread]: An error was encountered while trying to flush usage events
